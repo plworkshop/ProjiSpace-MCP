@@ -1,0 +1,22 @@
+{
+  "name": "projispace-chatgpt",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Local MCP server for the ProjiSpace desktop workspace",
+  "author": "pl.workshop",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=24.14.0" },
+  "bin": { "projispace-mcp": "src/server.mjs" },
+  "files": ["src/", "scripts/", "skills/", "assets/", "plugin.json", "mcp.json", "README.ru.md", "SECURITY.md", "NOTICE"],
+  "scripts": {
+    "start": "node src/server.mjs",
+    "demo": "node scripts/create-demo.mjs",
+    "config": "node scripts/print-config.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

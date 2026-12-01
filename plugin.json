@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "projispace-chatgpt",
+  "version": "0.3.0",
+  "description": "Work with ProjiSpace projects, schedules and references in chat through a private local MCP server.",
+  "author": { "name": "pl.workshop" },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ProjiSpace",
+        "shortDescription": "Projects, plans and references",
+        "longDescription": "Get a project suggestion for today, review deadlines and find reference photos. With write access enabled, create projects, save briefs and dates, and attach photos with their sources.",
+        "developerName": "pl.workshop",
+        "category": "Productivity",
+        "capabilities": ["Interactive"],
+        "logo": "./assets/projispace.png",
+        "composerIcon": "./assets/projispace.png",
+        "defaultPrompt": [
+          "What should I work on today in ProjiSpace?",
+          "Prepare a project brief and schedule in ProjiSpace.",
+          "Find and attach photo references to my ProjiSpace project."
+        ]
+      }
+    }
+  }
+}
